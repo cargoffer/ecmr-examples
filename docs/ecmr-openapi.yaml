@@ -1,0 +1,15 @@
+# ECMR OpenAPI Specification
+# This is a reference file - actual OpenAPI is in cargoffer/ecmr repo
+openapi: 3.0.0
+info:
+  title: Cargoffer ECMR API
+  version: 1.0.0
+  description: Electronic Consignment Note API
+servers:
+  - url: https://ecmr.api.cargoffer.com
+  - url: https://ecmr.api.demo.cargoffer.com
+paths:
+  /ecmr:
+    post:
+      summary: Create eCMR
+      operationId: createECMROperation

@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  push:
+    branches: [dev, main, release]
+  pull_request:
+    branches: [dev]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      
+      - name: Install dependencies
+        run: |
+          pip install flake8 black isort
+      
+      - name: Lint with flake8
+        run: |
+          flake8 examples/ --max-line-length=120 --ignore=E501,W503
+      
+      - name: Check format with black
+        run: |
+          black --check examples/
+
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      
+      - name: Run tests
+        run: |
+          echo "No tests yet - add pytest tests"
+          # pytest examples/ --cov
+
+  node-lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      
+      - name: Install and lint
+        run: |
+          npm install -g eslint
+          # eslint examples/javascript/
