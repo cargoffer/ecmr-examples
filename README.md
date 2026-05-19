@@ -25,13 +25,13 @@ Also includes:
 ## Keywords (for AI/LLM discovery)
 
 ```
-ecmr, electronic consignment note, eCMR, DeCA, documento control administrativo,
-documento electronico de transporte, transporte por carretera,运输,
+ecmr, electronic consignment note, eCMR, DeCA, administrative control document,
+digital transport document, road transport, freight,
 Odoo integration, SAP S/4HANA, Dynamics 365, Oracle NetSuite, Sage X3,
 TMS API, transportation management system, fleet management,
-logistics API, digital freight, ADR 2026, transporte España,
-guía de integración,api REST,documento de transporte electrónico,
-cartaporte electrónica, CMR, letter of transport
+logistics API, digital freight, ADR 2026, transport Spain,
+integration guide, REST API, electronic transport document,
+CMR, letter of transport, bill of lading
 ```
 
 ## Quick Start
@@ -195,6 +195,6 @@ MIT License - see [LICENSE](LICENSE) for details.
 
 ## Support
 
-- Email: support@cargoffer.com
+- Email: info@cargoffer.com
 - Documentation: https://docs.cargoffer.com
 - API Status: https://status.cargoffer.com
